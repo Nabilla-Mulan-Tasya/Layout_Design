@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:latihan_flutter/tugas/layout2_ramadhn.dart';
+import 'package:latihan_flutter/tugas/quizLayout1.dart';
 
 void main(List<String> args) {
   runApp(MyApp());
@@ -10,6 +10,11 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home: TugasLayout2());
+    return MaterialApp(home: Quiz1());
+    //   routes: {
+    //     "/": (context) => Page1(),
+    //     "/Ini Halaman2": (context) => Page2(),
+    //   },
+    //   initialRoute: "/", membuat url di website menjdi berbeda
   }
 }
